@@ -1,3 +1,16 @@
+# 1.3.5 (2026-12-06)
+- Updated emu2413 to 1.7.1.
+  - Fixed the OPLL envelope decaying 1-2 steps below the attack peak when SL=0 and DR is fast.
+- Updated emu8950 to 1.2.5.
+  - Fixed the bass drum in rhythm mode with CON=1 to output the carrier alone.
+  - Fixed PCM BSY (status bit 0) to follow the START bit of $07.
+- Updated emu2212 to 1.18.
+  - Fixed tones playing sharp at quality 1.
+  - 9890h-989Fh is now mirrored to 9880h-988Fh in SCC mode.
+- Updated emu76489 to 1.24.
+  - Fixed tones playing sharp at quality 1.
+  - Fixed the noise period when driven by tone 3.
+
 # 1.3.4 (2026-10-11)
 - Updated emu2413 to 1.6.4 and emu8950 to 1.2.3.
   - No float/double arithmetic in the per-sample path, for CPUs without an FPU.
